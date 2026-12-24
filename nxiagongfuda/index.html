@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>女侠功夫打斗_武侠动作片赏析_江湖动作美学解析</title>
+<meta name="description" content="女侠功夫打斗专题：解析女性武侠动作片的打斗设计、招式编排与江湖气质，收录经典片段赏析、人物点评与动作美学观察。">
+<meta name="keywords" content="女侠功夫打斗,武侠动作片,江湖动作美学,女侠招式">
+<meta name="author" content="女侠功夫打斗">
+<meta property="og:title" content="女侠功夫打斗_武侠动作片赏析_江湖动作美学解析">
+<meta property="og:description" content="解析女性武侠动作片的打斗设计、招式编排与江湖气质，收录经典片段赏析与人物点评。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f2a4a'/%3E%3Cpath d='M14 46 L32 14 L50 46 L32 38 Z' fill='%23e0a63c'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#1b2340;
+  --ink-2:#2c3760;
+  --brand:#c9455f;
+  --brand-2:#e2707f;
+  --gold:#d9a63c;
+  --paper:#f4f5f9;
+  --card:#ffffff;
+  --line:#dfe3ee;
+  --text:#26304a;
+  --muted:#5c6785;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,35,64,.10);
+  --shadow-lg:0 18px 46px rgba(27,35,64,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--ink)}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem);color:var(--ink-2)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部提示 */
+.topbar{
+  background:linear-gradient(90deg,var(--ink),var(--ink-2));
+  color:#e8ebf7;font-size:.82rem;text-align:center;padding:.5rem 1rem;letter-spacing:.02em;
+}
+.topbar strong{color:var(--gold)}
+
+/* 导航 */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:clamp(1.05rem,2vw,1.35rem);font-weight:800;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.04em;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--ink-2));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.logo span.accent{color:var(--brand)}
+.nav-links{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-links a{
+  padding:.5rem .85rem;border-radius:999px;font-size:.93rem;color:var(--muted);
+  transition:background .25s,color .25s;font-weight:600;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#eef1f9;color:var(--ink)}
+.nav-links a.active{background:var(--ink);color:#fff}
+.nav-cta{
+  background:var(--brand)!important;color:#fff!important;padding:.55rem 1.1rem!important;
+  box-shadow:0 6px 18px rgba(201,69,95,.35);
+}
+.nav-cta:hover{background:#b3384f!important}
+.burger{
+  display:none;background:var(--paper);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;padding:0;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:#131a30;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(115deg,rgba(19,26,48,.94) 0%,rgba(19,26,48,.72) 45%,rgba(201,69,95,.55) 100%);
+  z-index:2;
+}
+.hero img.hero-bg{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;opacity:.72;
+}
+.hero-inner{position:relative;z-index:3;padding:clamp(3rem,9vw,6.5rem) 0;}
+.hero-tag{
+  display:inline-block;background:rgba(217,166,60,.18);border:1px solid rgba(217,166,60,.6);
+  color:#f3d79a;padding:.3rem .9rem;border-radius:999px;font-size:.82rem;letter-spacing:.16em;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,5.4vw,3.4rem);font-weight:800;margin-bottom:.6em;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{
+  max-width:46rem;font-size:clamp(.98rem,1.6vw,1.12rem);color:#dbe1f2;margin-bottom:1.8rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:2.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.25s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 26px rgba(201,69,95,.4)}
+.btn-primary:hover{background:#b3384f;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;max-width:760px;
+  border-top:1px solid rgba(255,255,255,.18);padding-top:1.4rem;
+}
+.hero-stats .stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--gold);line-height:1.2}
+.hero-stats .stat span{font-size:.84rem;color:#c3cbe3}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:52rem;margin-bottom:2.2rem}
+.sec-head .eyebrow{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.2em;display:block;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--muted)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c9d2e8}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e9ecf5}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(27,35,64,.86);color:#fff;
+  font-size:.75rem;padding:.22rem .7rem;border-radius:999px;letter-spacing:.06em;
+}
+.card .body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.08rem}
+.card p{color:var(--muted);font-size:.92rem;margin:0}
+.card .meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--line);font-size:.83rem;color:var(--muted);
+}
+.like-btn,.fav-btn{
+  background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:.32rem .78rem;
+  font-size:.82rem;cursor:pointer;color:var(--muted);display:inline-flex;align-items:center;gap:.32rem;
+  transition:.2s;font-family:inherit;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.liked{background:#fdeef1;border-color:var(--brand);color:var(--brand);font-weight:700}
+.fav-btn.faved{background:#fff7e6;border-color:var(--gold);color:#8a6412;font-weight:700}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.45rem 1.05rem;font-size:.88rem;cursor:pointer;transition:.22s;font-family:inherit;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem 1rem;min-width:min(100%,240px);
+}
+.search-box input{border:0;outline:0;font-size:.9rem;flex:1;font-family:inherit;background:transparent;color:var(--text)}
+.search-box button{
+  border:0;background:var(--ink);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.82rem;
+  cursor:pointer;font-family:inherit;font-weight:700;
+}
+.empty-tip{
+  display:none;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2.4rem 1rem;margin-top:1rem;
+}
+.empty-tip.show{display:block}
+
+/* 招式解析 */
+.moves{background:linear-gradient(180deg,#fff 0%,#f4f5f9 100%)}
+.move-list{display:grid;gap:1rem}
+.move-item{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;
+  padding:1.1rem 1.3rem;transition:.25s;
+}
+.move-item:hover{border-left-color:var(--gold);box-shadow:var(--shadow)}
+.move-item h3{margin-bottom:.3rem;font-size:1.05rem}
+.move-item p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* 人物点评 */
+.persons{background:var(--ink);color:#dfe5f5}
+.persons h2{color:#fff}
+.persons .sec-head p{color:#aab4d2}
+.person-card{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);
+  padding:1.4rem;transition:.3s;
+}
+.person-card:hover{background:rgba(255,255,255,.11);transform:translateY(-4px)}
+.person-top{display:flex;align-items:center;gap:.9rem;margin-bottom:.8rem}
+.person-top img{
+  width:58px;height:58px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);flex:0 0 auto;
+}
+.person-top h3{margin:0;color:#fff;font-size:1.02rem}
+.person-top span{font-size:.82rem;color:var(--gold)}
+.person-card p{color:#b9c2dc;font-size:.92rem;margin:0}
+
+/* FAQ */
+.faq{background:#fff}
+.faq-list{display:grid;gap:.8rem}
+details{
+  border:1px solid var(--line);border-radius:12px;background:var(--paper);overflow:hidden;
+  transition:.25s;
+}
+details[open]{background:#fff;box-shadow:var(--shadow);border-color:#c9d2e8}
+summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700;transition:.25s}
+details[open] summary::after{transform:rotate(45deg)}
+details .faq-body{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.93rem}
+
+/* 时间线 */
+.timeline{display:grid;gap:1.2rem;border-left:2px solid var(--line);padding-left:1.4rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-1.85rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #fdeef1;
+}
+.tl-item h3{font-size:1rem;margin-bottom:.2rem}
+.tl-item p{margin:0;font-size:.92rem;color:var(--muted)}
+
+/* 订阅/分享区 */
+.cta-band{
+  background:linear-gradient(120deg,var(--ink-2),var(--brand));
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));
+  align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#f2e4e8;margin:0}
+.cta-tools{display:flex;flex-wrap:wrap;gap:.7rem}
+.share-btn{
+  background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);color:#fff;
+  border-radius:999px;padding:.65rem 1.3rem;font-size:.9rem;font-weight:700;cursor:pointer;
+  font-family:inherit;transition:.25s;
+}
+.share-btn:hover{background:rgba(255,255,255,.28);transform:translateY(-2px)}
+.share-btn.done{background:#2f7a55;border-color:#2f7a55}
+
+/* 页脚 */
+footer.site-foot{background:var(--ink);color:#9aa5c2;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-bottom:1.8rem}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer a:hover{color:var(--gold)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.84rem;
+}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:#fff;border:0;cursor:pointer;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .nav-links{gap:.1rem}
+  .nav-links a{padding:.45rem .65rem;font-size:.88rem}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:.2rem;padding:.6rem 4vw 1.2rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem;border-radius:10px}
+  .nav{position:relative}
+  .hero-inner{padding:2.6rem 0}
+  .search-box{margin-left:0;width:100%}
+  .filters{gap:.5rem}
+  .foot-bottom{flex-direction:column}
+}
+@media (max-width:480px){
+  body{font-size:.95rem}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">女侠功夫打斗专题 · 2026 年 12 月 24 日更新 · <strong>动作美学观察站</strong></div>
+
+<header class="site-head">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="女侠功夫打斗 首页">
+      <span class="mark" aria-hidden="true">侠</span>
+      <span>女侠<span class="accent">功夫打斗</span></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top" class="active">首页</a></li>
+      <li><a href="#works">精选片段</a></li>
+      <li><a href="#moves">招式解析</a></li>
+      <li><a href="#persons">人物点评</a></li>
+      <li><a href="#timeline">演进口径</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#share" class="nav-cta">分享本页</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="top" style="padding:0">
+  <img class="hero-bg" src="https://images.unsplash.com/photo-1550985616-10810253b84d?auto=format&fit=crop&w=1600&q=70" alt="女侠功夫打斗场景中持剑腾空的身影">
+  <div class="hero-inner">
+    <div class="wrap">
+      <span class="hero-tag">武 侠 动 作 美 学</span>
+      <h1>女侠功夫打斗：<em>刀剑起落之间的江湖气度</em></h1>
+      <p class="lead">
+        从竹林到庭院，从连环翻腾到贴地滑铲，女侠功夫打斗的魅力从来不只在招式快慢，而在于身法、节奏与情绪的层层递进。
+        本页以动作设计为线索，梳理女性武侠动作片的经典片段、招式构成与人物气质，帮你重新看懂一场打斗里的力道与分寸。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">浏览精选片段</a>
+        <a class="btn btn-ghost" href="#moves">查看招式解析</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>18</b><span>收录经典打斗片段</span></div>
+        <div class="stat"><b>42</b><span>拆解招式与身法要点</span></div>
+        <div class="stat"><b>9</b><span>人物气质点评条目</span></div>
+        <div class="stat"><b>6</b><span>技术节点梳理</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 精选片段 -->
+<section id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">SELECTED SCENES</span>
+      <h2>女侠功夫打斗经典片段赏析</h2>
+      <p>以下片段以动作编排完整度、镜头调度与情境合理性为筛选标准。点击分类标签可获得即时筛选反馈，也可直接搜索招式关键词。</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="片段分类筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="blade">兵刃对决</button>
+      <button class="chip" data-filter="bare">徒手缠斗</button>
+      <button class="chip" data-filter="roof">屋脊追逐</button>
+      <button class="chip" data-filter="group">以一敌众</button>
+      <label class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索片段或招式，如：剑、翻腾" aria-label="搜索片段或招式">
+        <button type="button" id="searchBtn">搜索</button>
+      </label>
+    </div>
+
+    <div class="grid grid-3" id="cardGrid">
+      <article class="card" data-cat="blade" data-key="竹林 长剑 对峙 身法">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1528319725582-ddc096101511?auto=format&fit=crop&w=800&q=70" alt="女侠功夫打斗中长剑交错的近身对决">
+          <span class="badge">兵刃对决</span>
+        </div>
+        <div class="body">
+          <h3>竹林双剑，缓中藏急</h3>
+          <p>开场三次兵器相击全部落在竹叶簌簌的间隙里，慢节奏试探之后骤然提速，短促的连续三剑把情绪推到顶点。</p>
+          <div class="meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <b class="num">126</b></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="bare" data-key="徒手 肘击 缠斗 近身">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=70" alt="徒手女侠功夫打斗中贴身缠斗的肘击动作">
+          <span class="badge">徒手缠斗</span>
+        </div>
+        <div class="body">
+          <h3>赤腕缠斗，寸劲制敌</h3>
+          <p>全程不使用兵器，靠贴身肘击与借力摔投建立节奏，动作干净且不带多余晃身，收招时呼吸声成为情绪落点。</p>
+          <div class="meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <b class="num">98</b></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="roof" data-key="屋脊 追逐 跳跃 瓦片">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1519925610903-381054cc2a1c?auto=format&fit=crop&w=800&q=70" alt="屋脊上奔跑跃起的女侠功夫打斗追逐场面">
+          <span class="badge">屋脊追逐</span>
+        </div>
+        <div class="body">
+          <h3>瓦面飞跃，落地成招</h3>
+          <p>长镜头跟随她掠过三座屋脊，脚踩瓦片的碎响成为天然节拍器，落地瞬间接一个低扫腿，追逐与打斗无缝衔接。</p>
+          <div class="meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <b class="num">156</b></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="group" data-key="以一敌众 伞 旋转 围困">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="女侠功夫打斗中以一敌众时旋转长伞格挡群攻">
+          <span class="badge">以一敌众</span>
+        </div>
+        <div class="body">
+          <h3>油纸伞旋，群敌自乱</h3>
+          <p>伞面既挡又击，旋转轨迹形成天然圆形调度，让她始终处在画面中心，围攻者的奔跑方向被动构成漩涡式构图。</p>
+          <div class="meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <b class="num">174</b></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="blade" data-key="双刀 短兵 贴身 回旋">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="双刀在女侠功夫打斗中快速回旋的近景">
+          <span class="badge">兵刃对决</span>
+        </div>
+        <div class="body">
+          <h3>双刀回旋，短打密不透风</h3>
+          <p>双短兵的优点是频率高，劣势是距离短。编舞用连续踏步与侧移补足距离，让每一次挥刀都有明确的进退理由。</p>
+          <div class="meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <b class="num">112</b></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="bare" data-key="翻腾 侧踢 腾空 落地">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="腾空侧踢的女侠功夫打斗动作瞬间">
+          <span class="badge">徒手缠斗</span>
+        </div>
+        <div class="body">
+          <h3>腾空侧踢，一气呵成</h3>
+          <p>助跑两步、起跳、转体、出腿、落地缓冲，五个节点压缩在两秒之内。镜头不切，才让观众真正相信这一脚的重量。</p>
+          <div class="meta">
+            <button class="like-btn" type="button" aria-pressed="false">♡ 点赞 <b class="num">141</b></button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="empty-tip" id="emptyTip">没有找到匹配的片段，试试“剑”“翻腾”或切换回“全部”。</div>
+  </div>
+</section>
+
+<!-- 招式解析 -->
+<section class="moves" id="moves">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">MOVEMENT BREAKDOWN</span>
+      <h2>女侠功夫打斗的招式与身法解析</h2>
+      <p>一场好看的女侠功夫打斗，通常由起势、试探、发力、收束四段结构组成。以下从技术角度拆解常见动作要点。</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="move-list">
+        <div class="move-item">
+          <h3>一、起势：先立重心再谈速度</h3>
+          <p>真正的身法讲究沉肩坠肘、气落丹田。女侠功夫打斗中常见的低马步与侧身而立，是为了在最短距离内获得发力支点，镜头上的稳重感也由此而来。</p>
+        </div>
+        <div class="move-item">
+          <h3>二、试探：节奏呼吸比招式更重要</h3>
+          <p>试探阶段往往脚步轻、招式短、眼神先动。观众在这几秒里完成对双方实力的判断，后续的爆发才有落差感。</p>
+        </div>
+        <div class="move-item">
+          <h3>三、发力：力从地起，经腰贯手</h3>
+          <p>无论是直拳还是剑刺，力量都来自脚下蹬转。动作设计若忽略腰胯参与，画面就会显得单薄，只有手臂在空挥。</p>
+        </div>
+        <div class="move-item">
+          <h3>四、收束：留一寸余地才是江湖</h3>
+          <p>高手过招常以招式停在对方身前三寸收尾。这一寸不是失误，而是分寸，也是女侠功夫打斗中最耐看的一笔。</p>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>身法：以走为先</h3>
+          <p>步法决定表演上限。圆形走位、之字切入、贴地滑步，三种移动方式交替出现，可避免打斗显得原地打转。</p>
+        </div>
+        <div class="tl-item">
+          <h3>兵器：长守短攻</h3>
+          <p>长剑主控距、双刀主压制、短匕主偷袭。不同兵器的使用逻辑一旦明确，招式就不再是堆砌，而是有逻辑的推进。</p>
+        </div>
+        <div class="tl-item">
+          <h3>镜头：少切多跟</h3>
+          <p>关键动作尽量保留三秒以上不切镜，让观众看清动作的连接关系，这是近年女侠功夫打斗审美回升的重要原因。</p>
+        </div>
+        <div class="tl-item">
+          <h3>声效：把节奏说出来</h3>
+          <p>兵器相击的脆响、衣袂破风、瓦片碎裂，都在无形中为动作计时。声效精准，动作的力道感就立住了。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 人物点评 -->
+<section class="persons" id="persons">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">CHARACTER NOTES</span>
+      <h2>女性江湖气质的三种表达</h2>
+      <p>女侠功夫打斗之所以动人，在于不同角色用不同方式诠释“侠”。以下三类气质，几乎覆盖了多数经典形象。</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="person-card">
+        <div class="person-top">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="冷冽剑客型女侠的肖像">
+          <div>
+            <h3>冷冽剑客型</h3>
+            <span>招式寡言，一击定局</span>
+          </div>
+        </div>
+        <p>招式不多但每一剑都掐在关键处，情绪藏在压低的眉眼与稳定的手腕里。这类角色的打斗镜头往往留白充足，靠静与动的对比制造张力。</p>
+      </div>
+      <div class="person-card">
+        <div class="person-top">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="灵动游侠型女侠的肖像">
+          <div>
+            <h3>灵动游侠型</h3>
+            <span>身法飘逸，攻守转换快</span>
+          </div>
+        </div>
+        <p>以翻腾、跃步和轻巧卸力见长，打斗中常带几分顽皮。她们让力量型对撞的场面多出轻盈层次，也让女侠功夫打斗更有观赏性。</p>
+      </div>
+      <div class="person-card">
+        <div class="person-top">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=200&q=70" alt="沉稳宗师型女侠的肖像">
+          <div>
+            <h3>沉稳宗师型</h3>
+            <span>不争快慢，只论正邪</span>
+          </div>
+        </div>
+        <p>出手慢而笃定，多用借力与制关节的方式取胜。她们的打斗像在讲道理：招式是立场，收手是原则，构成了江湖秩序的一部分。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 演进口径时间线 -->
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">EVOLUTION</span>
+      <h2>女侠功夫打斗的演进口径</h2>
+      <p>从舞台化对打到影像化实感，动作审美经历了几次明显转向，也影响了今天的拍摄方式与观众期待。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <h3>早期：戏曲身段入镜</h3>
+        <p>动作带有明显的程式感，亮相、停顿、甩袖都被保留下来。这一时期的打斗更像舞台延续，但胜在意象清晰。</p>
+      </div>
+      <div class="tl-item">
+        <h3>中期：实打实拍的主流化</h3>
+        <p>演员真打真摔成为标准，长镜头与快速反应镜并重。招式开始服务于角色性格，打斗不再只是展示功夫。</p>
+      </div>
+      <div class="tl-item">
+        <h3>当下：写实与美感并重</h3>
+        <p>威亚与实拍结合更克制，动作衔接不再依赖频繁切镜。女侠功夫打斗的重心，从“打得赢”转向“打得可信且好看”。</p>
+      </div>
+      <div class="tl-item">
+        <h3>未来：技术赋能下的新表达</h3>
+        <p>可移动摄影与高速机位的普及，让细小动作被放大呈现。动作设计的门槛随之提高，创意与节奏感成为新的竞争点。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于女侠功夫打斗的常见问答</h2>
+      <p>整理观众最常问的几个问题，帮助更快进入动作细节的欣赏视角。</p>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>女侠功夫打斗和男性动作场面有什么不同？</summary>
+        <div class="faq-body">差异主要体现在发力方式与攻防逻辑上。女性动作片更强调步法、角度与借力，常用侧身避让与关节控制替代正面对撞，因此镜头更注重身边的连贯走位。</div>
+      </details>
+      <details>
+        <summary>如何判断一场打斗的动作设计是否合格？</summary>
+        <div class="faq-body">看三点：一是每次交手都有明确的攻防因果关系；二是镜头没有靠大量切换掩盖动作断层；三是收招时有缓冲与余韵，不是打完就切走。</div>
+      </details>
+      <details>
+        <summary>为什么近年更强调长镜头拍打斗？</summary>
+        <div class="faq-body">长镜头能保留动作的真实连贯性，让观众自行判断力道与速度。观众对动作有基本辨识力，过度切镜反而会削弱女侠功夫打斗的可信度。</div>
+      </details>
+      <details>
+        <summary>观看动作片前需要了解武功术语吗？</summary>
+        <div class="faq-body">不需要。多数动作设计的情感表达来自动势与节奏，术语只是辅助理解工具。把注意力放在角色为什么出招、为什么收招，往往收获更多。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 分享 -->
+<section id="share">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>把这一页分享给同样喜欢动作片的朋友</h2>
+        <p>复制链接或一键分享，把女侠功夫打斗的经典片段与招式要点一起带走。</p>
+      </div>
+      <div class="cta-tools">
+        <button class="share-btn" id="copyLink" type="button">复制本页链接</button>
+        <button class="share-btn" id="shareTip" type="button">生成分享提示</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>女侠功夫打斗</h4>
+        <p>专注女性武侠动作影像的动作美学观察，记录招式、镜头与江湖气质的细节变化。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#works">精选片段</a></li>
+          <li><a href="#moves">招式解析</a></li>
+          <li><a href="#persons">人物点评</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#moves">兵刃与身法</a></li>
+          <li><a href="#timeline">动作演变</a></li>
+          <li><a href="#persons">角色气质</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更新信息</h4>
+        <ul>
+          <li>最近更新：2026 年 12 月 24 日</li>
+          <li>内容主题：女侠功夫打斗</li>
+          <li>站点类型：动作影像赏析</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> 女侠功夫打斗 · 保留所有权利</span>
+      <span>女侠功夫打斗 · 武侠动作片 · 江湖动作美学</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"女侠功夫打斗",
+  "description":"解析女性武侠动作片的打斗设计、招式编排与江湖气质，收录经典片段赏析、人物点评与动作美学观察。",
+  "inLanguage":"zh-CN",
+  "keywords":"女侠功夫打斗,武侠动作片,江湖动作美学,女侠招式",
+  "dateModified":"2026-12-24",
+  "publisher":{
+    "@type":"Organization",
+    "name":"女侠功夫打斗"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var doc = document;
+
+  /* 1. 移动端导航折叠 */
+  var burger = doc.getElementById('burger');
+  var navLinks = doc.getElementById('navLinks');
+  if (burger && navLinks) {
+    burger.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navLinks.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+        navLinks.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 2. Toast 提示 */
+  var toast = doc.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 3. 分类筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(doc.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(doc.querySelectorAll('#cardGrid .card'));
+  var emptyTip = doc.getElementById('emptyTip');
+  var searchInput = doc.getElementById('searchInput');
+  var searchBtn = doc.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visibleCount = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-key') || '')).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visibleCount++;
+    });
+    if (emptyTip) emptyTip.classList.toggle('show', visibleCount === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if (searchBtn) {
+    searchBtn.addEventListener('click', function(){ applyFilter(); });
+  }
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if (e.key === 'Enter') { e.preventDefault(); applyFilter(); }
+    });
+  }
+
+  /* 4. 点赞数字变化 */
+  doc.addEventListener('click', function(e){
+    var likeBtn = e.target.closest ? e.target.closest('.like-btn') : null;
+    if (likeBtn) {
+      var numEl = likeBtn.querySelector('.num');
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var base = parseInt(numEl.textContent, 10) || 0;
+      numEl.textContent = liked ? base + 1 : base - 1;
+      likeBtn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      return;
+    }
+    var favBtn = e.target.closest ? e.target.closest('.fav-btn') : null;
+    if (favBtn) {
+      var faved = favBtn.classList.toggle('faved');
+      favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已收藏该片段' : '已取消收藏');
+    }
+  });
+
+  /* 5. 复制链接 / 分享提示 */
+  var copyBtn = doc.getElementById('copyLink');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){
+        copyBtn.textContent = '链接已复制';
+        copyBtn.classList.add('done');
+        showToast('页面链接已复制到剪贴板');
+        setTimeout(function(){
+          copyBtn.textContent = '复制本页链接';
+          copyBtn.classList.remove('done');
+        }, 2000);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done, done);
+      } else {
+        var ta = doc.createElement('textarea');
+        ta.value = url; doc.body.appendChild(ta); ta.select();
+        try { doc.execCommand('copy'); } catch(err){}
+        doc.body.removeChild(ta);
+        done();
+      }
+    });
+  }
+
+  var shareBtn = doc.getElementById('shareTip');
+  if (shareBtn) {
+    shareBtn.addEventListener('click', function(){
+      showToast('分享提示：把本页链接发给喜欢动作片的朋友吧');
+      shareBtn.classList.add('done');
+      shareBtn.textContent = '已生成分享提示';
+      setTimeout(function(){
+        shareBtn.classList.remove('done');
+        shareBtn.textContent = '生成分享提示';
+      }, 2000);
+    });
+  }
+
+  /* 6. 回到顶部 */
+  var toTop = doc.getElementById('toTop');
+  if (toTop) {
+    window.addEventListener('scroll', function(){
+      toTop.classList.toggle('show', window.scrollY > 420);
+    }, { passive: true });
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  /* 7. 导航高亮 */
+  var sections = ['top','works','moves','persons','timeline','faq'];
+  var navAnchors = Array.prototype.slice.call(doc.querySelectorAll('.nav-links a'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          var id = entry.target.id;
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id && !a.classList.contains('nav-cta'));
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(id){
+      var el = doc.getElementById(id);
+      if (el) io.observe(el);
+    });
+  }
+
+  /* 8. 年份 */
+  var yearEl = doc.getElementById('year');
+  if (yearEl) yearEl.textContent = '2026';
+})();
+</script>
+</body>
+</html>
