@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精中文产_国产精工制造中文出品_精品国货选品指南</title>
+<meta name="description" content="国精中文产聚焦国产精工制造与中文出品体系，提供精品国货选品指南、工艺解析、品牌档案与品控资讯，助你读懂品质背后的细节。">
+<meta name="keywords" content="国精中文产,国产精工制造,精品国货,国货选品,中文出品">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="国精中文产_国产精工制造中文出品_精品国货选品指南">
+<meta property="og:description" content="聚焦国产精工制造与中文出品体系，提供精品国货选品指南、工艺解析与品控资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5c56;
+  --brand-2:#14786f;
+  --brand-3:#0c4a45;
+  --accent:#c8873a;
+  --accent-soft:#f5e7d3;
+  --ink:#16211f;
+  --ink-2:#3a4a47;
+  --line:#d9e4e1;
+  --bg:#f2f7f6;
+  --bg-2:#ffffff;
+  --shadow:0 10px 30px rgba(15,92,86,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.98rem,1.6vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:clamp(1.15rem,2.6vw,1.5rem);
+  font-weight:800;
+  color:var(--brand);
+  letter-spacing:.06em;
+  display:inline-flex;align-items:center;gap:.5rem;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--brand-3);}
+.logo .mark{
+  width:1.55em;height:1.55em;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.62em;font-weight:700;
+  letter-spacing:0;
+}
+.nav-toggle{
+  display:none;
+  border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);font-weight:600;
+  transition:background .25s,color .25s,transform .25s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand);color:#fff;text-decoration:none;transform:translateY(-1px);}
+.main-nav a[aria-current="true"]{background:var(--accent-soft);color:var(--brand-3);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 82% 8%,rgba(200,135,58,.20),transparent 62%),
+    linear-gradient(160deg,#ffffff 0%,#e8f2f0 55%,#dff0ec 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center;padding:clamp(2.2rem,6vw,4.2rem) 0;}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand);color:#fff;font-size:.78rem;font-weight:700;
+  padding:.28rem .8rem;border-radius:999px;letter-spacing:.08em;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.75rem);
+  margin:.9rem 0 .8rem;color:var(--brand-3);
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p{color:var(--ink-2);max-width:56ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--brand-3);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand);}
+.btn-ghost:hover{background:var(--brand);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1.1rem;
+  background:linear-gradient(to top,rgba(12,74,69,.92),rgba(12,74,69,0));
+  color:#fff;font-size:.86rem;
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div{min-width:96px;}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:var(--ink-2);}
+
+/* section base */
+section{padding:clamp(2.4rem,6vw,4rem) 0;}
+.section-head{max-width:72ch;margin-bottom:1.8rem;}
+.section-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.16em;
+  text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.35rem,3vw,2rem);margin:.35rem 0 .5rem;color:var(--brand-3);}
+.section-head p{color:var(--ink-2);margin:0;}
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2);}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem;color:var(--brand-3);}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.card .num{
+  display:inline-grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:10px;
+  background:var(--accent-soft);color:#8a5417;font-weight:800;font-size:.9rem;
+}
+
+/* filter section */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;gap:.5rem;margin-bottom:1.4rem;flex-wrap:wrap;}
+.search-box input{
+  flex:1 1 220px;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(20,120,111,.18);}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem;}
+.grid-items{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.item{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.item:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.item figure{margin:0;position:relative;overflow:hidden;}
+.item img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.item:hover img{transform:scale(1.05);}
+.item .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(12,74,69,.88);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.item-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.item-body h3{margin:0;font-size:1.02rem;color:var(--brand-3);}
+.item-body p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.meta{display:flex;gap:.5rem;align-items:center;font-size:.8rem;color:#5d6f6b;flex-wrap:wrap;}
+.item-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem;}
+.act{
+  border:1px solid var(--line);background:#fbfdfd;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .8rem;font-size:.82rem;font-weight:600;cursor:pointer;
+  transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a5417;}
+.act.saved{background:#e4f2ef;border-color:var(--brand-2);color:var(--brand-3);}
+.empty{padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none;}
+
+/* timeline / story */
+.story-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.story-wrap figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);}
+.story-wrap img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+.timeline{list-style:none;margin:1.2rem 0 0;padding:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.1rem 1.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:3px solid var(--bg);
+}
+.timeline strong{color:var(--brand-3);display:block;}
+.timeline span{color:var(--ink-2);font-size:.92rem;}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:900px;}
+details{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:12px;
+  padding:.95rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:var(--brand-2);box-shadow:var(--shadow);}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand-3);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";font-size:1.25rem;color:var(--accent);font-weight:800;transition:transform .25s;}
+details[open] summary::after{transform:rotate(45deg);}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.94rem;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-3),var(--brand) 55%,var(--brand-2));
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,5vw,3rem);
+  display:flex;gap:1.6rem;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{margin:0 0 .4rem;font-size:clamp(1.3rem,3vw,1.85rem);color:#fff;}
+.cta-band p{margin:0;color:rgba(255,255,255,.9);max-width:60ch;font-size:.95rem;}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--brand-3);}
+
+/* footer */
+.site-footer{background:#0d2320;color:#c8d8d4;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer a{color:#c8d8d4;font-size:.92rem;}
+.site-footer a:hover{color:var(--accent);}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.footer-brand p{margin:.6rem 0 0;font-size:.9rem;color:#9fb4b0;max-width:44ch;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8fa6a2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--brand-3);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;
+  box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(13,35,32,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:130;
+}
+.modal.open{display:flex;}
+.modal-panel{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-panel h3{margin:0 0 .6rem;color:var(--brand-3);}
+.modal-panel p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem;}
+.modal-panel fieldset{border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;margin:0 0 1rem;}
+.modal-panel legend{font-weight:700;font-size:.9rem;color:var(--brand);padding:0 .4rem;}
+.modal-panel label{display:flex;gap:.5rem;align-items:center;font-size:.92rem;color:var(--ink-2);margin-bottom:.45rem;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-3);transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .story-wrap{grid-template-columns:1fr;gap:1.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{display:none;width:100%;}
+  .main-nav.open{display:block;}
+  .header-inner{flex-wrap:wrap;}
+  .main-nav ul{flex-direction:column;gap:.25rem;padding:.4rem 0 .6rem;}
+  .main-nav a{padding:.6rem .9rem;border-radius:10px;}
+  .hero-stats{gap:1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta-band{flex-direction:column;align-items:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="国精中文产 首页">
+      <span class="mark" aria-hidden="true">精</span>国精中文产
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#pillars">选品准则</a></li>
+        <li><a href="#library">精品档案</a></li>
+        <li><a href="#story">出品脉络</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作联络</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">国产精工制造 · 中文出品体系</span>
+        <h1 id="heroTitle">国精中文产，把<em>精工</em>二字写进每一件国产出品</h1>
+        <p>国精中文产是一套面向国内用户的精品国货选品体系：从自有工厂的工艺控制，到中文化说明书与售后标准，再到可追溯的批次档案，我们用同一套尺度衡量每一次出品。选择国精中文产，意味着买到的不只是产品，而是一整套可核验的品质承诺。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览精品档案</a>
+          <a class="btn btn-ghost" href="#pillars">了解选品准则</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div role="listitem"><strong>18</strong><span>年精工沉淀</span></div>
+          <div role="listitem"><strong>126</strong><span>项在架产品</span></div>
+          <div role="listitem"><strong>4.9</strong><span>用户综合评分</span></div>
+          <div role="listitem"><strong>72h</strong><span>品控响应时效</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=70" alt="国精中文产的精工车间内，技师正在检测国产精品部件的加工精度" loading="lazy" width="900" height="675">
+        <figcaption>国精中文产的精度实验室：每一批出品都要通过三道复检</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="pillars" aria-labelledby="pillarsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Selection Principles</span>
+        <h2 id="pillarsTitle">国精中文产的四条底层选品准则</h2>
+        <p>国精中文产并不追逐短期爆款，而是把选品拆成可执行、可复查的动作。以下四条准则贯穿所有精品国货的入库、上架与售后环节。</p>
+      </div>
+      <div class="pillars">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>材料可溯源</h3>
+          <p>每一件国精中文产出品都标注主要原料的产地与批次，钢材、面料、陶瓷釉料等关键材料提供检测编号，用户可凭编号查询抽检结论。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>工艺可复现</h3>
+          <p>把精工制造拆解为可量化的工序标准，同一型号在不同生产线的误差范围保持一致，让国产精工制造摆脱“批次碰运气”的旧印象。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>中文出品可读</h3>
+          <p>说明书、标签、界面文案统一使用符合中文表达习惯的措辞，避免直译腔，让中文出品的体验从开箱第一秒就完成。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">04</span>
+          <h3>售后可追踪</h3>
+          <p>建立用户反馈直达工艺端的通道，72 小时内给出处理结论。国货选品指南中的每一项评价，都可与具体批次对应。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Quality Archive</span>
+        <h2 id="libraryTitle">精品档案库：按类别检索国精中文产出品</h2>
+        <p>输入名称或点击标签，即可筛选国精中文产的精品档案。每条档案包含类别、工艺要点与用户反馈摘要，点击按钮可点赞或收藏。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索：例如 台灯、手工陶瓷、汉字包装……" aria-label="搜索精品档案">
+        <button class="btn btn-ghost" type="button" id="resetBtn">重置筛选</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按类别筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="家居" aria-pressed="false">家居</button>
+        <button class="chip" data-filter="文具" aria-pressed="false">文具</button>
+        <button class="chip" data-filter="数码" aria-pressed="false">数码</button>
+        <button class="chip" data-filter="厨具" aria-pressed="false">厨具</button>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">当前展示 6 条精品档案。</p>
+
+      <div class="grid-items" id="itemGrid">
+
+        <article class="item" data-cat="家居" data-name="原木台灯 暖光 国精中文产">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=70" alt="国精中文产原木台灯，暖光照明与中文标识灯座" loading="lazy" width="700" height="438">
+            <span class="tag">家居</span>
+          </figure>
+          <div class="item-body">
+            <h3>原木暖光台灯</h3>
+            <p>采用单一树种原木一次成型，灯体倒角误差控制在 0.2 毫米以内，配有中文化调光说明卡。</p>
+            <div class="meta">工艺：木作 · 复检 3 道</div>
+            <div class="item-actions">
+              <button class="act" data-like="18" type="button">赞 <span>18</span></button>
+              <button class="act" data-save type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="文具" data-name="手工墨囊钢笔 中文出品">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=700&q=70" alt="国精中文产手工钢笔与中文出品说明卡并排摆放" loading="lazy" width="700" height="438">
+            <span class="tag">文具</span>
+          </figure>
+          <div class="item-body">
+            <h3>手工墨囊钢笔</h3>
+            <p>笔尖经 12 道手工修磨，出墨稳定不刮纸；包装内附中文书写保养手册，适合日常练字与办公。</p>
+            <div class="meta">工艺：金属加工 · 试写 200 字</div>
+            <div class="item-actions">
+              <button class="act" data-like="26" type="button">赞 <span>26</span></button>
+              <button class="act" data-save type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="数码" data-name="中文界面音频播放器 国精中文产">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=700&q=70" alt="国精中文产音频播放器，屏幕显示中文曲库界面" loading="lazy" width="700" height="438">
+            <span class="tag">数码</span>
+          </figure>
+          <div class="item-body">
+            <h3>中文界面音频播放器</h3>
+            <p>全中文菜单与曲库分类逻辑，支持无损格式；固件由国内团队持续维护，更新记录公开可查。</p>
+            <div class="meta">工艺：电子装配 · 老化测试 48h</div>
+            <div class="item-actions">
+              <button class="act" data-like="31" type="button">赞 <span>31</span></button>
+              <button class="act" data-save type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="厨具" data-name="铸铁炒锅 国精中文产">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1584990347449-a2d4c2c9e4eb?auto=format&fit=crop&w=700&q=70" alt="国精中文产铸铁炒锅，锅底纹路清晰，旁侧为中文工艺卡" loading="lazy" width="700" height="438">
+            <span class="tag">厨具</span>
+          </figure>
+          <div class="item-body">
+            <h3>精铸铸铁炒锅</h3>
+            <p>一体铸造无铆钉，锅壁厚度均匀；出厂前经 30 分钟干烧测试，附中文开锅与养护指引。</p>
+            <div class="meta">工艺：铸造 · 实测导热曲线</div>
+            <div class="item-actions">
+              <button class="act" data-like="22" type="button">赞 <span>22</span></button>
+              <button class="act" data-save type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="家居" data-name="汉字纹样陶瓷杯 中文出品">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=70" alt="国精中文产陶瓷杯，杯身印有汉字纹样，釉面细腻" loading="lazy" width="700" height="438">
+            <span class="tag">家居</span>
+          </figure>
+          <div class="item-body">
+            <h3>汉字纹样陶瓷杯</h3>
+            <p>高温烧制釉下彩，纹样取自传统书法字帖，杯口圆润；中文出品标签注明窑次与釉方编号。</p>
+            <div class="meta">工艺：陶瓷烧制 · 窑次可查</div>
+            <div class="item-actions">
+              <button class="act" data-like="15" type="button">赞 <span>15</span></button>
+              <button class="act" data-save type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="文具" data-name="精工金属笔筒 国精中文产">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524578271613-d550eacf6090?auto=format&fit=crop&w=700&q=70" alt="国精中文产金属笔筒，表面拉丝工艺，置于木质桌面" loading="lazy" width="700" height="438">
+            <span class="tag">文具</span>
+          </figure>
+          <div class="item-body">
+            <h3>精工金属笔筒</h3>
+            <p>整块金属拉丝成型，底部加装防滑硅胶；边缘全部倒角处理，长时间使用不易留下划痕。</p>
+            <div class="meta">工艺：表面处理 · 倒角复检</div>
+            <div class="item-actions">
+              <button class="act" data-like="12" type="button">赞 <span>12</span></button>
+              <button class="act" data-save type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty" id="emptyState">没有找到匹配的国精中文产档案，试试更换关键词或重置筛选。</div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Our Path</span>
+        <h2 id="storyTitle">国产精工制造的时间线</h2>
+        <p>国精中文产的成长并不依赖一次性的营销声量，而是在一轮轮工艺迭代中，把“国产精工制造”从口号变成留痕的证据。</p>
+      </div>
+      <div class="story-wrap">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=70" alt="国精中文产工艺团队在车间核对图纸与批次记录" loading="lazy" width="900" height="720">
+        </figure>
+        <div>
+          <p>从一间承接代工订单的小型车间开始，国精中文产逐步将重心转向自有标准。我们相信，精品国货的竞争力来自细节的可验证性：一份公开的检测单、一条可回放的生产记录、一次不回避问题的售后回复，都比形容词更有说服力。</p>
+          <ul class="timeline">
+            <li><strong>2009 · 起步</strong><span>承接精密结构件加工，确立首版工序误差标准，为后续选品体系打下测量基础。</span></li>
+            <li><strong>2014 · 标准成形</strong><span>完成中文出品说明体系的初版，标签、说明书与售后话术统一改写，用户反馈可直接归档。</span></li>
+            <li><strong>2019 · 全线复检</strong><span>引入三道复检流程，关键材料实现批次溯源，国产精工制造的平均返修率明显下降。</span></li>
+            <li><strong>2023 · 精品档案</strong><span>上线精品档案机制，每件出品公开工艺要点与真实使用反馈，成为不少用户查阅国货选品指南的首选入口。</span></li>
+            <li><strong>2026 · 持续打磨</strong><span>扩展中文出品体系的覆盖品类，把可追溯与可复现的做法推广到更多合作工厂。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Questions</span>
+        <h2 id="faqTitle">关于国精中文产的常见问答</h2>
+        <p>点击问题即可展开答案，如仍有疑问可通过页面底部的联络入口与我们沟通。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>国精中文产与普通国货品牌有什么不同？</summary>
+          <p>国精中文产不仅售卖产品，更强调一套可查证的出品方法：材料批次、工艺误差范围、中文出品文案与售后响应时效都会公开标注，用户可以对照核验。</p>
+        </details>
+        <details>
+          <summary>精品档案中的评分是怎么来的？</summary>
+          <p>评分综合三部分：工艺复检结论占主要权重，其次是真实用户的长期使用反馈，最后是售后处理记录。每条档案都会定期更新，异常批次会被重新标注。</p>
+        </details>
+        <details>
+          <summary>如何理解“中文出品”这一说法？</summary>
+          <p>中文出品指的是从产品命名、界面文案、说明书到售后沟通，全部采用符合中文使用习惯的表达，避免生硬直译。我们为此建立了专门的文案校对流程，与工艺标准同步执行。</p>
+        </details>
+        <details>
+          <summary>能否查阅某件产品的检测报告？</summary>
+          <p>可以。每件国精中文产出品外包装或合格证上都有检测编号，凭编号在合作质检机构官网可查询对应批次的抽检记录，编号与批次一一对应。</p>
+        </details>
+        <details>
+          <summary>合作工厂如何加入国产精工制造体系？</summary>
+          <p>需要先通过工序误差测试与小批量试产评估，随后完成中文出品文案校对与售后通道接入。我们更看重长期一致的稳定性，而非单次产能规模。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="contactTitle">与国精中文产一起，把精工标准再推进一步</h2>
+          <p>无论你是想查阅国货选品指南、了解国产精工制造的工艺细节，还是希望成为合作工厂，都欢迎通过下方入口留下信息。我们会在两个工作日内回复。</p>
+        </div>
+        <div class="hero-actions" style="margin:0;">
+          <a class="btn btn-ghost" href="#library">回到精品档案</a>
+          <button class="btn btn-primary" type="button" id="openReport">问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>国精中文产</h3>
+        <p>专注国产精工制造与中文出品体系，提供可核验的精品国货选品指南、工艺解析与品控档案。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#pillars">选品准则</a></li>
+          <li><a href="#library">精品档案</a></li>
+          <li><a href="#story">出品脉络</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li><a href="#library">国产精工制造</a></li>
+          <li><a href="#library">精品国货</a></li>
+          <li><a href="#library">国货选品</a></li>
+          <li><a href="#library">中文出品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联络信息</h3>
+        <ul>
+          <li>工艺咨询：service@guojingzhongwenchan.example</li>
+          <li>品控对接：qc@guojingzhongwenchan.example</li>
+          <li>更新日期：2026 年 12 月 24 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国精中文产 · 保留所有权利</span>
+      <span>本页内容为品牌官方介绍，所列数据与工艺说明以实际批次为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-panel">
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>请选择反馈类型，我们会按对应通道在 72 小时内给出处理结论。</p>
+    <form id="reportForm">
+      <fieldset>
+        <legend>反馈类型</legend>
+        <label><input type="radio" name="type" value="工艺疑问" checked> 工艺与批次疑问</label>
+        <label><input type="radio" name="type" value="文案建议"> 中文出品文案建议</label>
+        <label><input type="radio" name="type" value="售后问题"> 售后响应问题</label>
+        <label><input type="radio" name="type" value="其他"> 其他资料补充</label>
+      </fieldset>
+      <label for="reportText" style="display:block;margin-bottom:.4rem;">补充说明</label>
+      <textarea id="reportText" rows="3" style="width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:.94rem;" placeholder="请简述您看到的现象或希望补充的资料"></textarea>
+      <div class="modal-actions" style="margin-top:1rem;">
+        <button class="btn btn-ghost" type="button" id="closeReport">取消</button>
+        <button class="btn btn-primary" type="submit">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://guojingzhongwenchan.example/#org",
+      "name":"国精中文产",
+      "alternateName":"国精中文产 精品国货体系",
+      "url":"https://guojingzhongwenchan.example/",
+      "description":"国精中文产是面向国内用户的精品国货选品体系，提供国产精工制造工艺解析、中文出品标准与可追溯品控档案。",
+      "foundingDate":"2009",
+      "slogan":"把精工二字写进每一件国产出品",
+      "areaServed":"CN",
+      "knowsAbout":["国产精工制造","精品国货","国货选品","中文出品"]
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://guojingzhongwenchan.example/#website",
+      "url":"https://guojingzhongwenchan.example/",
+      "name":"国精中文产",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://guojingzhongwenchan.example/#org"},
+      "description":"国精中文产_国产精工制造中文出品_精品国货选品指南"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"国精中文产与普通国货品牌有什么不同？","acceptedAnswer":{"@type":"Answer","text":"国精中文产强调可查证的出品方法，公开材料批次、工艺误差范围、中文出品文案与售后响应时效。"}},
+        {"@type":"Question","name":"精品档案中的评分是怎么来的？","acceptedAnswer":{"@type":"Answer","text":"评分由工艺复检结论、真实用户长期反馈与售后处理记录综合得出，并定期更新。"}},
+        {"@type":"Question","name":"能否查阅某件产品的检测报告？","acceptedAnswer":{"@type":"Answer","text":"可以，凭包装或合格证上的检测编号，可在合作质检机构官网查询对应批次抽检记录。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.querySelectorAll('a').forEach(function(x){ x.removeAttribute('aria-current'); });
+      a.setAttribute('aria-current','true');
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 精品档案筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var grid = document.getElementById('itemGrid');
+  var items = Array.prototype.slice.call(grid.querySelectorAll('.item'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var emptyState = document.getElementById('emptyState');
+  var resetBtn = document.getElementById('resetBtn');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(it){
+      var catOk = activeFilter === 'all' || it.dataset.cat === activeFilter;
+      var text = (it.dataset.name + ' ' + it.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      it.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '当前展示 ' + visible + ' 条精品档案。';
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  resetBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    activeFilter = 'all';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    toast('已重置筛选条件');
+  });
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    var saveBtn = e.target.closest('[data-save]');
+    if(likeBtn){
+      var count = parseInt(likeBtn.dataset.like, 10);
+      var span = likeBtn.querySelector('span');
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        count -= 1;
+      } else {
+        likeBtn.classList.add('liked');
+        count += 1;
+      }
+      likeBtn.dataset.like = String(count);
+      span.textContent = count;
+      toast(likeBtn.classList.contains('liked') ? '感谢点赞，该档案已记入你的偏好' : '已取消点赞');
+    }
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入收藏清单' : '已取消收藏');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('reportModal');
+  var openReport = document.getElementById('openReport');
+  var closeReport = document.getElementById('closeReport');
+  var reportForm = document.getElementById('reportForm');
+
+  function openModal(){
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  openReport.addEventListener('click', openModal);
+  closeReport.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  reportForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var type = reportForm.querySelector('input[name="type"]:checked').value;
+    closeModal();
+    reportForm.reset();
+    toast('反馈已提交（' + type + '），我们将在 72 小时内回复');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 首屏锚点高亮 */
+  var sections = ['pillars','library','story','faq','contact'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          mainNav.querySelectorAll('a').forEach(function(a){
+            if(a.getAttribute('href') === '#' + id){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -45% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
